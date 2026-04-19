@@ -1,0 +1,17 @@
+{
+  "id": "super-right-click",
+  "title": "Super Right Click",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": ["index.js"],
+  "styles": ["index.css"],
+  "authors": [
+    {
+      "name": "Supe",
+      "flags": {}
+    }
+  ]
+}

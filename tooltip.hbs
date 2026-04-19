@@ -1,0 +1,7 @@
+<div id="super-right-click">
+    {{#each BUTTONS as |button|}}
+        <button type="button" data-action="{{button.action}}" class="plain">
+            <i class="fa-fw {{button.icon}}"></i> {{button.label}}
+        </button>
+    {{/each}}
+</div>

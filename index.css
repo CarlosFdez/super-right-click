@@ -1,0 +1,25 @@
+#super-right-click {
+    position: absolute;
+    z-index: var(--z-index-tooltip);
+
+    background: var(--color-cool-5-90);
+    font-family: var(--font-body);
+    font-size: var(--font-size-14);
+    line-height: var(--font-size-16);
+    color: var(--color-light-1);
+    border-radius: 4px;
+    box-shadow: 0 0 4px #000;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    
+    button {
+        justify-content: start;
+        white-space: nowrap;
+        padding: 8px;
+        height: auto;
+    }
+}
